@@ -3,6 +3,9 @@
 **Tools:** Tableau Public
 **Story:** [View the Tableau story](https://public.tableau.com/app/profile/wes.burns/viz/ChemCorpDashboard1/Story1)
 
+<img width="1090" height="473" alt="ChemCorp Dashboard " src="https://github.com/user-attachments/assets/5ee2b8c3-cb7b-473e-ae75-0854373aaa79" />
+
+
 ## Business question
 ChemCorp lost five long-time customers, about 10% of sales. How does it protect market share: where should it grow, where should it cut, and where is the risk?
 
@@ -19,6 +22,12 @@ ChemCorp lost five long-time customers, about 10% of sales. How does it protect 
 - **The biggest product depends on that one industry.** Chemical K brings in $9.69M (23% of revenue), and 99.8% of it goes to Paper and Packaging.
 - **Chemical A is the clearest phase-down candidate.** It averages a 1.6% margin per sale, 41% of its sales lose money, and it is only 2% of revenue.
 - **Loss-making sales matter more than loss-making customers.** Only 4 of 544 customers lose money ($9K), but 1,254 individual sales lose $201K. Removing those sales would lift margin from 59.1% to 60.5%.
+
+## Approach
+Broke the question into four parts (where revenue comes from, where it is profitable, where to grow and where money is lost), then built one Tableau dashboard per branch and led the story with the answer.
+
+<img width="1500" height="1125" alt="ChemCorp-Issue-Tree" src="https://github.com/user-attachments/assets/2a035db9-0e60-48be-bde4-ff875b1443e2" />
+
 
 ## Recommendations
 1. **Grow** Machinery and Biotechnology
